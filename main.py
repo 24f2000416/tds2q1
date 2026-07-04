@@ -6,7 +6,7 @@ import uuid
 app = FastAPI()
 
 ALLOWED_ORIGIN = "https://dash-eyjt7p.example.com"
-EMAIL = "your-email@example.com"   # 🔴 replace this
+EMAIL = "24f2000416@ds.study.iitm.ac.in"   # 🔴 replace this
 
 # Middleware for headers
 @app.middleware("http")
